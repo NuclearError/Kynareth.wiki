@@ -14,7 +14,7 @@ As a gardener, I want to:
 
 I needed a calendar quickly for actual gardening reasons and didn't have time to wait until I'd finished coding. So, I decided to write up my yearly plan in Google Sheets as a stop-gap, and in doing so I identified pain points and hassles that I hoped a single page app would remove.
 
-![Excerpt from a basic Google Sheets calendar](http://imgur.com/a/OM5Qh)
+![Excerpt from a basic Google Sheets calendar](//imgur.com/OM5Qh)
 
 Having written the calendar in Google Sheets, I identified the following problems that I wanted to solve:
 
