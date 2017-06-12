@@ -30,3 +30,11 @@ Any task can be used by itself, ie. a note can contain one task only, and it can
 Each task can only be used once per note.
 
 Each task can only have one month assigned to it.
+
+A task is represented in JSON like this:
+````
+{
+"type": "Sow Indoors",
+"month": "Feb"
+}
+````
