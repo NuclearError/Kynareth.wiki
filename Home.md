@@ -8,3 +8,7 @@
 ## Data
 
 * [Example Data: v1](https://github.com/NuclearError/Kynareth/wiki/Example-Data:-v1)
+
+## Design
+
+* [Early Visual Designs](https://github.com/NuclearError/Kynareth/wiki/Early-Visual-Designs)
