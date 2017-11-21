@@ -1,5 +1,7 @@
 # Kynareth Calendar Wiki Contents
 
+[Why I think this code is good ...](https://github.com/NuclearError/Kynareth/wiki/Why-I-think-this-code-is-good-...)
+
 ## Planning
 
 * [Requirements Generation and Production Planning](https://github.com/NuclearError/Kynareth/wiki/Requirements-Generation-and-Production-Planning)
