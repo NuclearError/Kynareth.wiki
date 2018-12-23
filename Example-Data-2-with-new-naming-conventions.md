@@ -31,11 +31,11 @@ An example of a `TaskSchedule` which is NOT a `PlantSchedule` might be something
       "tasks": [
         {
           "type": "Rake",
-          "month": "December"
+          "month": "Dec"
         },
         {
           "type": "Spread mulch",
-          "month": "February"
+          "month": "Feb"
         },
       ]
     }
