@@ -10,7 +10,7 @@
 ## Data
 
 * [Example Data: v1](https://github.com/NuclearError/Kynareth/wiki/Example-Data:-v1)
-* [Example Data: v2)(https://github.com/NuclearError/Kynareth/wiki/Example-Data-2-with-new-naming-conventions)
+* [Example Data: v2](https://github.com/NuclearError/Kynareth/wiki/Example-Data-2-with-new-naming-conventions)
 
 ## Design
 
